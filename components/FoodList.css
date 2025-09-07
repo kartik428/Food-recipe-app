@@ -1,0 +1,7 @@
+.container{
+  width: 42rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columns */
+  gap: 20px; /* space between cards */
+  padding: 20px;
+}

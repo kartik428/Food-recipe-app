@@ -1,0 +1,9 @@
+.navbar{
+    background-color: #CC3333;
+}
+.navbar h1{
+    padding: 12px;
+    font-size: 3rem;
+    display: flex;
+    justify-content: center;
+}

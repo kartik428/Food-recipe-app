@@ -1,0 +1,55 @@
+.itemContainer {
+  width: 300px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  margin: 20px auto;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  transition: transform 0.2s ease-in-out;
+}
+
+.itemContainer:hover {
+  transform: scale(1.02);
+}
+
+.itemContainer h1 {
+  font-size: 1.5rem;
+  margin: 16px 0;
+  color: #333;
+}
+
+.itemContainer img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+.itemContainer button {
+    background-color: #ff6b6b;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    width: 8rem;
+    margin: 16px 0;
+    border-radius: 6px;
+    cursor: pointer;
+    left: 5rem;
+    font-size: 1rem;
+    position: relative;
+    transition: background-color 0.3s ease;
+}
+
+.itemContainer button:hover {
+  background-color: #ff4c4c;
+}
+
+.cardGrid {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
